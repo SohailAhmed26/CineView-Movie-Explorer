@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineView – Movie Explorer</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <a class="brand" href="#"><span>Cine</span><span>View</span></a>
+
+        <nav class="desktop-nav">
+            <a href="#" id="nav-home" class="active">Home</a>
+            <a href="#" id="nav-popular">Popular</a>
+            <a href="#" id="nav-toprated">Top Rated</a>
+
+            <div class="cat-wrapper" id="desktop-cat-wrapper">
+                <button class="cat-btn" id="desktop-cat-btn">
+                    Categories
+                    <span class="cat-arrow"></span>
+                </button>
+                <div class="cat-dropdown" id="desktop-cat-dropdown"></div>
+            </div>
+        </nav>
+
+        <div class="search-bar">
+            <input type="text" id="desktop-search-input" placeholder="Search movies…" autocomplete="off" />
+            <button id="desktop-search-btn">Search</button>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+            <span class="hline"></span>
+            <span class="hline"></span>
+            <span class="hline"></span>
+        </button>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#" id="mob-home" class="active">🏠 Home</a>
+        <a href="#" id="mob-popular">🔥 Popular</a>
+        <a href="#" id="mob-toprated">⭐ Top Rated</a>
+
+        <button class="mobile-cat-btn" id="mob-cat-btn">
+            🎬 Categories
+            <span class="mobile-cat-arrow"></span>
+        </button>
+        <div class="mobile-cat-grid" id="mob-cat-grid"></div>
+
+        <div class="search-row">
+            <input type="text" id="mob-search-input" placeholder="Search movies…" autocomplete="off" />
+            <button id="mob-search-btn">Search</button>
+        </div>
+    </div>
+
+    <main>
+        <div class="section-title" id="section-label">Popular Movies</div>
+        <div class="grid" id="movie-grid"></div>
+        <div class="pagination" id="pagination"></div>
+    </main>
+
+    <div class="overlay" id="overlay" role="dialog" aria-modal="true">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+            <div class="modal-inner" id="modal-inner"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
